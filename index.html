@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- DEMO: remove noindex when site goes live -->
+<meta name="robots" content="noindex">
+<title>LaPosh Salon | Hair, Nails &amp; Makeup in Clearwater, FL</title>
+<meta name="description" content="LaPosh Salon has been in Northwood Plaza in the heart of Countryside since 1990. Hair, nails and makeup for men, women and children. Call (727) 726-1600.">
+<link rel="canonical" href="https://wilsoninnovations.net/laposh-salon/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LaPosh Salon | Hair, Nails &amp; Makeup in Clearwater, FL">
+<meta property="og:description" content="A family salon in Northwood Plaza, Clearwater since 1990. Hair, nails and makeup. Call (727) 726-1600.">
+<meta property="og:url" content="https://wilsoninnovations.net/laposh-salon/">
+<meta property="og:image" content="https://wilsoninnovations.net/laposh-salon/images/salon-interior.jpg">
+<meta property="og:site_name" content="LaPosh Salon">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LaPosh Salon | Clearwater, FL">
+<meta name="twitter:description" content="A family salon in Northwood Plaza, Clearwater since 1990.">
+<meta name="twitter:image" content="https://wilsoninnovations.net/laposh-salon/images/salon-interior.jpg">
+<meta name="theme-color" content="#1F3B31">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Mulish:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231F3B31'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' fill='%23D8B978' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
+<style>
+/* ---------- base reset ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body,h1,h2,h3,h4,p,ul,ol,figure,blockquote,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+img,svg{max-width:100%;height:auto;display:block}
+figure{margin:0;margin-left:0;margin-right:0}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+
+:root{
+  --cream:#FAF6EE;
+  --cream-2:#F3EDE1;
+  --cream-3:#EDE5D5;
+  --paper:#FFFDF9;
+  --green:#1F3B31;
+  --green-2:#2E5748;
+  --green-deep:#16291F;
+  --gilt:#A98449;
+  --gilt-2:#D8B978;
+  --ink:#1B1E1C;
+  --muted:#5C6660;
+  --line:rgba(31,59,49,.14);
+  --hair:rgba(169,132,73,.38);
+  --sh-1:0 1px 2px rgba(22,41,31,.07);
+  --sh-2:0 2px 6px rgba(22,41,31,.06),0 14px 34px rgba(22,41,31,.09);
+  --sh-3:0 3px 10px rgba(22,41,31,.08),0 26px 60px rgba(22,41,31,.13);
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --r:16px;
+  --wrap:1180px;
+}
+
+body{
+  font-family:"Mulish",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  line-height:1.62;
+  font-size:17px;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+
+.wrap{width:100%;max-width:var(--wrap);margin-left:auto;margin-right:auto;padding-left:22px;padding-right:22px}
+
+h1,h2,h3,.disp{font-family:"Gloock",Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.015em;line-height:1.1;text-wrap:balance}
+
+.eyebrow{
+  display:flex;align-items:center;gap:11px;
+  font-size:.72rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase;
+  color:var(--gilt);margin-bottom:18px;
+}
+.eyebrow::before{content:"";width:30px;height:1px;background:var(--gilt);flex:0 0 auto}
+
+/* ---------- reveals (JS-gated, JS-off safe) ---------- */
+html.js .reveal{opacity:0;transform:translateY(26px) scale(.975);filter:blur(7px)}
+html.js .reveal.in{opacity:1;transform:none;filter:none;
+  transition:opacity .8s var(--ease),transform .8s var(--ease),filter .8s var(--ease)}
+@media (prefers-reduced-motion:reduce){
+  html.js .reveal{opacity:1;transform:none;filter:none;transition:none}
+}
+
+/* ---------- header ---------- */
+.hdr{position:sticky;top:0;z-index:50;background:rgba(250,246,238,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hdr-in{display:flex;align-items:center;gap:14px;min-height:70px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;flex-direction:column;justify-content:center;min-width:0;flex:1 1 auto}
+.brand-name{font-family:"Gloock",Georgia,serif;font-size:clamp(1.28rem,4.4vw,1.62rem);line-height:1.12;color:var(--green);letter-spacing:-.01em}
+.brand-sub{font-size:.66rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gilt);font-weight:700;margin-top:3px}
+.hdr-nav{display:none}
+.hdr-cta{
+  margin-left:auto;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  background:var(--green);color:var(--cream);
+  min-height:46px;min-width:46px;padding:0 14px;border-radius:999px;
+  font-weight:700;font-size:.94rem;letter-spacing:.01em;
+  box-shadow:var(--sh-1);transition:background .28s var(--ease),transform .28s var(--ease),box-shadow .28s var(--ease);
+}
+.hdr-cta:hover{background:var(--green-2);transform:translateY(-1px);box-shadow:var(--sh-2)}
+.hdr-cta svg{width:19px;height:19px;flex:0 0 auto}
+.hdr-cta .lbl{display:none}
+
+/* ---------- buttons ---------- */
+.btn{
+  position:relative;overflow:hidden;
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:52px;padding:0 26px;border-radius:999px;
+  font-weight:700;font-size:1rem;letter-spacing:.01em;
+  transition:transform .3s var(--ease),box-shadow .3s var(--ease),background .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease);
+}
+.btn svg{width:19px;height:19px;flex:0 0 auto;transition:transform .3s var(--ease)}
+.btn-1{background:var(--green);color:var(--cream);box-shadow:var(--sh-2)}
+.btn-1::after{content:"";position:absolute;top:0;left:-120%;width:55%;height:100%;
+  background:linear-gradient(100deg,transparent,rgba(216,185,120,.38),transparent);transition:left .75s var(--ease)}
+.btn-1:hover{background:var(--green-2);transform:translateY(-2px);box-shadow:var(--sh-3)}
+.btn-1:hover::after{left:130%}
+.btn-2{background:transparent;color:var(--green);border:1.5px solid var(--hair)}
+.btn-2:hover{background:var(--paper);border-color:var(--gilt);transform:translateY(-2px);box-shadow:var(--sh-2)}
+.btn-2:hover svg{transform:translateX(3px)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:linear-gradient(178deg,var(--cream) 0%,var(--cream-2) 100%);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(60% 55% at 88% 12%,rgba(216,185,120,.16),transparent 70%)}
+.hero-in{position:relative;display:grid;grid-template-columns:1fr;gap:34px;align-items:center;
+  padding-top:44px;padding-bottom:52px;min-height:auto}
+.hero h1{font-size:clamp(2.35rem,8.4vw,4.05rem);color:var(--green-deep);line-height:1.06;max-width:19ch}
+.hero h1 em{font-style:normal;color:var(--gilt);}
+.hero-sub{margin-top:20px;font-size:clamp(1.02rem,2.4vw,1.17rem);color:var(--muted);max-width:46ch;line-height:1.66}
+.hero-cta{display:flex;flex-wrap:wrap;gap:13px;margin-top:28px}
+.chip{
+  display:flex;flex-wrap:wrap;align-items:center;gap:0;margin-top:28px;
+  background:rgba(255,253,249,.82);backdrop-filter:blur(6px);
+  border:1px solid var(--line);border-radius:14px;box-shadow:var(--sh-1);
+  padding:4px 0;max-width:520px;
+}
+.chip-i{display:flex;flex-direction:column;gap:2px;padding:11px 18px;flex:1 1 auto;min-width:110px}
+.chip-i+.chip-i{border-left:1px solid var(--line)}
+.chip-k{font-family:"Gloock",Georgia,serif;font-size:1.16rem;color:var(--green);line-height:1.1}
+.chip-k .star{color:var(--gilt-2)}
+.chip-v{font-size:.71rem;letter-spacing:.11em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.hero-fig{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:var(--sh-3);
+  border:1px solid rgba(255,255,255,.7)}
+.hero-fig::after{content:"";position:absolute;inset:0;border-radius:var(--r);
+  box-shadow:inset 0 0 0 1px var(--hair);pointer-events:none}
+.hero-fig img{width:100%;aspect-ratio:4/3.1;object-fit:cover;transform:scale(1.045);
+  animation:kb 22s var(--ease) forwards}
+@keyframes kb{to{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.hero-fig img{animation:none;transform:none}}
+
+/* ---------- sections ---------- */
+.sec{padding-top:66px;padding-bottom:66px;position:relative}
+.sec-paper{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-tint{background:linear-gradient(180deg,var(--cream-2),var(--cream));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-green{background:var(--green-deep);color:var(--cream);border-top:1px solid var(--green-2);border-bottom:1px solid var(--green-2)}
+.sec-head{max-width:60ch;margin-bottom:40px}
+.sec-head h2{font-size:clamp(1.85rem,4.6vw,3.05rem);color:var(--green-deep)}
+.sec-green .sec-head h2{color:var(--cream)}
+.sec-head p{margin-top:15px;color:var(--muted);font-size:1.04rem;line-height:1.68}
+.sec-green .sec-head p{color:rgba(250,246,238,.74)}
+
+/* ---------- services ---------- */
+.svc{display:grid;grid-template-columns:1fr;gap:16px}
+.card{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--r);
+  padding:26px 24px;box-shadow:var(--sh-1);
+  transition:transform .38s var(--ease),box-shadow .38s var(--ease),border-color .38s var(--ease);
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--sh-2);border-color:var(--hair)}
+.ic{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(145deg,var(--green),var(--green-2));margin-bottom:16px;box-shadow:var(--sh-1)}
+.ic svg{width:23px;height:23px;stroke:var(--gilt-2);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:1.28rem;color:var(--green-deep);margin-bottom:9px}
+.card p{color:var(--muted);font-size:.97rem;line-height:1.63}
+
+/* ---------- split ---------- */
+.split{display:grid;grid-template-columns:1fr;gap:32px;align-items:center}
+.split-fig{border-radius:var(--r);overflow:hidden;box-shadow:var(--sh-2);border:1px solid var(--line);position:relative}
+.split-fig img{width:100%;aspect-ratio:4/3.4;object-fit:cover;transition:transform .9s var(--ease)}
+.split-fig:hover img{transform:scale(1.045)}
+.split-body p{color:var(--muted);margin-top:15px;line-height:1.7}
+.sec-green .split-body p{color:rgba(250,246,238,.76)}
+.tick{margin-top:22px;display:grid;gap:11px}
+.tick li{display:flex;gap:12px;align-items:flex-start;font-size:.99rem;color:var(--ink)}
+.sec-green .tick li{color:rgba(250,246,238,.9)}
+.tick svg{width:19px;height:19px;flex:0 0 auto;margin-top:3px;stroke:var(--gilt);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sec-green .tick svg{stroke:var(--gilt-2)}
+
+/* ---------- reviews: 2-col desktop, 1-col mobile ---------- */
+.rv{display:grid;grid-template-columns:1fr;gap:18px}
+.rv-card{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--r);
+  padding:28px 26px;box-shadow:var(--sh-1);position:relative;
+  transition:transform .38s var(--ease),box-shadow .38s var(--ease),border-color .38s var(--ease);
+}
+.rv-card:hover{transform:translateY(-3px);box-shadow:var(--sh-2);border-color:var(--hair)}
+.rv-stars{color:var(--gilt-2);letter-spacing:.18em;font-size:.95rem;margin-bottom:13px}
+.rv-card p{color:var(--ink);font-size:1rem;line-height:1.72}
+.rv-who{margin-top:17px;padding-top:15px;border-top:1px solid var(--line);
+  font-weight:800;font-size:.85rem;letter-spacing:.09em;text-transform:uppercase;color:var(--green)}
+.rv-note{margin-top:26px;font-size:.87rem;color:var(--muted);text-align:center}
+
+/* ---------- products ---------- */
+.brands{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.brands li{
+  border:1px solid rgba(216,185,120,.34);border-radius:999px;padding:8px 17px;
+  font-size:.88rem;font-weight:600;color:rgba(250,246,238,.92);background:rgba(250,246,238,.05)
+}
+
+/* ---------- visit ---------- */
+.visit{display:grid;grid-template-columns:1fr;gap:30px}
+.info{display:grid;gap:20px}
+.info-row{display:flex;gap:15px;align-items:flex-start}
+.info-row svg{width:21px;height:21px;flex:0 0 auto;margin-top:3px;stroke:var(--gilt);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.info-k{font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);font-weight:800;margin-bottom:3px}
+.info-v{font-size:1.04rem;color:var(--ink);line-height:1.55}
+.info-v a{border-bottom:1px solid var(--hair)}
+.info-v a:hover{color:var(--gilt)}
+.hrs{margin-top:4px;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--paper);box-shadow:var(--sh-1)}
+.hrs li{display:flex;justify-content:space-between;gap:16px;padding:11px 18px;font-size:.96rem}
+.hrs li+li{border-top:1px solid var(--line)}
+.hrs .d{font-weight:700;color:var(--green)}
+.hrs .t{color:var(--muted)}
+.hrs .closed .t{color:rgba(92,102,96,.62)}
+
+/* ---------- final cta ---------- */
+.fin{text-align:center;max-width:640px;margin-left:auto;margin-right:auto}
+.fin h2{font-size:clamp(1.9rem,4.8vw,3rem);color:var(--cream)}
+.fin p{margin-top:16px;color:rgba(250,246,238,.76);line-height:1.68}
+.fin .hero-cta{justify-content:center;margin-top:28px}
+.sec-green .btn-2{color:var(--cream);border-color:rgba(216,185,120,.45)}
+.sec-green .btn-2:hover{background:rgba(250,246,238,.07);border-color:var(--gilt-2)}
+.sec-green .btn-1{background:var(--gilt);color:var(--green-deep)}
+.sec-green .btn-1:hover{background:var(--gilt-2)}
+
+/* ---------- footer ---------- */
+.ft{background:var(--cream-3);border-top:1px solid var(--line);padding-top:40px;padding-bottom:40px}
+.ft-in{display:grid;gap:22px}
+.ft-name{font-family:"Gloock",Georgia,serif;font-size:1.4rem;color:var(--green)}
+.ft p{color:var(--muted);font-size:.94rem;margin-top:7px;line-height:1.6}
+.ft-b{border-top:1px solid var(--line);margin-top:8px;padding-top:20px;
+  display:flex;flex-wrap:wrap;gap:9px;justify-content:space-between;font-size:.86rem;color:var(--muted)}
+.ft-b a{color:var(--green);font-weight:700;border-bottom:1px solid var(--hair)}
+.ft-b a:hover{color:var(--gilt)}
+
+/* ---------- responsive ---------- */
+@media (min-width:620px){
+  .hdr-cta .lbl{display:inline}
+  .hdr-cta{padding:0 20px}
+  .svc{grid-template-columns:repeat(2,1fr)}
+  .visit{grid-template-columns:1fr}
+}
+@media (min-width:900px){
+  body{font-size:17.5px}
+  .wrap{padding-left:34px;padding-right:34px}
+  .hdr-nav{display:flex;gap:28px;margin-left:30px}
+  .hdr-nav a{font-size:.93rem;font-weight:600;color:var(--muted);transition:color .25s var(--ease)}
+  .hdr-nav a:hover{color:var(--green)}
+  .brand{flex:0 0 auto}
+  .hero-in{grid-template-columns:1.04fr .96fr;gap:52px;padding-top:60px;padding-bottom:70px;
+    min-height:clamp(560px,84vh,780px)}
+  .hero-fig img{aspect-ratio:4/4.05}
+  .sec{padding-top:92px;padding-bottom:92px}
+  .svc{grid-template-columns:repeat(3,1fr);gap:20px}
+  .split{grid-template-columns:.92fr 1.08fr;gap:52px}
+  .split.rev .split-fig{order:2}
+  .rv{grid-template-columns:repeat(2,1fr);gap:20px}
+  .visit{grid-template-columns:1.02fr .98fr;gap:48px;align-items:start}
+  .ft-in{grid-template-columns:1.4fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <div class="brand">
+      <span class="brand-name">LaPosh Salon</span>
+      <span class="brand-sub">Clearwater &middot; Since 1990</span>
+    </div>
+    <nav class="hdr-nav">
+      <a href="#services">Services</a>
+      <a href="#story">Our Salon</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="hdr-cta" href="tel:+17277261600" aria-label="Call LaPosh Salon at (727) 726-1600">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span class="lbl">(727) 726-1600</span>
+    </a>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-body">
+        <div class="eyebrow">Northwood Plaza &middot; Clearwater</div>
+        <h1>Countryside's salon <em>since 1990</em></h1>
+        <p class="hero-sub">Hair, nails and makeup for men, women and children &mdash; in the same Northwood Plaza spot for over three decades. Every visit can start with a free consultation, so we hear what you want before we begin.</p>
+        <div class="hero-cta">
+          <a class="btn btn-1" href="tel:+17277261600">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call (727) 726-1600
+          </a>
+          <a class="btn btn-2" href="#services">
+            See our services
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+        <div class="chip">
+          <div class="chip-i">
+            <span class="chip-k"><span class="star">&#9733;</span> 4.8</span>
+            <span class="chip-v">106 Google reviews</span>
+          </div>
+          <div class="chip-i">
+            <span class="chip-k">1990</span>
+            <span class="chip-v">In Northwood Plaza</span>
+          </div>
+          <div class="chip-i">
+            <span class="chip-k">Hair &middot; Nails</span>
+            <span class="chip-v">&amp; Makeup</span>
+          </div>
+        </div>
+      </div>
+      <figure class="hero-fig">
+        <img src="images/salon-interior.jpg" width="1500" height="1379" alt="The shampoo area inside LaPosh Salon, with three basins, rolled towels on pipe shelving and an antique-white cabinet of hair products." fetchpriority="high" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="sec sec-paper" id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">What we do</div>
+        <h2>A full-service salon under one roof</h2>
+        <p>LaPosh is a full service salon &mdash; hair, skin and nails. Men, women and children are all welcome, so the whole family can book the same afternoon.</p>
+      </div>
+      <div class="svc">
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/></svg></div>
+          <h3>Cuts &amp; Styling</h3>
+          <p>Cuts and styling for men, women and children, plus formal styles when there's an occasion on the calendar.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-3.5 4-6 6.8-6 10a6 6 0 0 0 12 0c0-3.2-2.5-6-6-10z"/></svg></div>
+          <h3>Color &amp; Highlights</h3>
+          <p>Highlights, lowlights and corrective color, alongside a permanent color line the salon has built its product shelf around.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14s1.5-2 8-2 8 2 8 2M7 14v3a5 5 0 0 0 10 0v-3M9 8V5a3 3 0 0 1 6 0v3"/></svg></div>
+          <h3>Smoothing &amp; Treatments</h3>
+          <p>Conditioning treatments, keratin relaxer and textured services, with scalp-care products stocked in house.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 20V9a3 3 0 0 1 6 0v11M7 20h10M10 5.5 12 3l2 2.5"/></svg></div>
+          <h3>Extensions</h3>
+          <p>Hair extensions fitted in the salon &mdash; another service on the same menu as your regular cut and color.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21V10.5a4 4 0 0 1 8 0V21zM10 10V5.5a2 2 0 0 1 4 0V10"/></svg></div>
+          <h3>Nails</h3>
+          <p>A nail artist works out of the salon, so a manicure can be added to the same appointment as your hair.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9" width="16" height="12" rx="2"/><path d="M9 9V6a3 3 0 0 1 6 0v3M12 13v4"/></svg></div>
+          <h3>Makeup</h3>
+          <p>Makeup services from the salon's own line, Ashton Anderson &mdash; a full range for eyes, lips and skin, also sold at the front.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY / CONSULTATION -->
+  <section class="sec" id="story">
+    <div class="wrap">
+      <div class="split">
+        <figure class="split-fig reveal">
+          <img src="images/styling.jpg" width="425" height="425" alt="A round brush and blow dryer working through long blonde hair during a styling session." loading="lazy" decoding="async">
+        </figure>
+        <div class="split-body reveal">
+          <div class="eyebrow">Start with a conversation</div>
+          <h2>We'd rather talk it through first</h2>
+          <p>You can call or stop in to schedule a free consultation before you book anything. Bring a photo, bring an idea, or bring a question about whether something will work with your hair &mdash; that conversation is free, and it's the part we'd rather not skip.</p>
+          <ul class="tick">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free consultations &mdash; call or stop in to set one up</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Professionally licensed stylists</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Appointments recommended &mdash; the chairs fill up</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Ask about the salon's Wigs for Kids partnership</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NAILS / SECOND SPLIT -->
+  <section class="sec sec-tint">
+    <div class="wrap">
+      <div class="split rev">
+        <figure class="split-fig reveal">
+          <img src="images/nail-artistry.jpg" width="1100" height="1326" alt="A finished manicure from LaPosh Salon: deep red almond nails outlined with fine gold detailing." loading="lazy" decoding="async">
+        </figure>
+        <div class="split-body reveal">
+          <div class="eyebrow">Hair, nails &amp; makeup</div>
+          <h2>One salon, one appointment</h2>
+          <p>Nails and makeup were added to what LaPosh already did, which means a cut, a color, a manicure and a makeup application don't have to be four separate trips across town.</p>
+          <p>Clients come in from across Pinellas County &mdash; Clearwater, Safety Harbor, Dunedin, Palm Harbor, East Lake, Oldsmar, Tarpon Springs, Tampa, and over the bridge from St. Petersburg.</p>
+          <div class="hero-cta">
+            <a class="btn btn-1" href="tel:+17277261600">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Book by phone
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="sec sec-paper" id="reviews">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">From Google</div>
+        <h2>Clients who've stayed for decades</h2>
+        <p>LaPosh holds a 4.8-star average across 106 Google reviews. A few of them, in their own words.</p>
+      </div>
+      <div class="rv">
+        <article class="rv-card reveal">
+          <div class="rv-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>&ldquo;Been coming here for almost 30 yrs. Can&rsquo;t say enough wonderful things about LaPosh and its staff. My son has literally grown up here and loves himself some Uncle Andrew . It would be a mistake not to come here. We love this place more than words can say.&rdquo;</p>
+          <div class="rv-who">Kristin B.</div>
+        </article>
+        <article class="rv-card reveal">
+          <div class="rv-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>&ldquo;Best hair coloring I&rsquo;ve ever had. They always treat you so well. Daniel is excellent, knows his stuff and I come out looking and feeling great.&rdquo;</p>
+          <div class="rv-who">Tamarie A.</div>
+        </article>
+        <article class="rv-card reveal">
+          <div class="rv-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>&ldquo;I&rsquo;ve been going here since 2006! You know it&rsquo;s a quality salon when the staff has been consistent for over 10 years! Everybody is fantastic, from the front desk to the stylists themselves. They truly are a small family who care about their clients! An excellent addition has also been the option to get your nails done at the salon! Their nail artist is very talented and reasonably priced as well! They also have a makeup artist if that&rsquo;s a service you need. I would most definitely recommend them for any hair, nail, or makeup services!&rdquo;</p>
+          <div class="rv-who">Paige D.</div>
+        </article>
+        <article class="rv-card reveal">
+          <div class="rv-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>&ldquo;Tara Lee never disappoints &#10024; She is so talented with highlights as well as haircuts &amp; styling. I moved to Florida 4 years ago and I am so thankful I found her to be my new hairstylist. She always takes her time and shows how much she cares. She also is just a sweet person to talk to throughout the appointment. I always recommend her to friends or anyone that asks me where I get my hair done. Thank you for always making my hair look amazing &#10024; I highly recommend if you&rsquo;re in need of any type of hair service.&rdquo;</p>
+          <div class="rv-who">Ava P.</div>
+        </article>
+      </div>
+      <p class="rv-note">Reviews are quoted from LaPosh Salon&rsquo;s Google Business Profile.</p>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="sec sec-green">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">On the shelf</div>
+        <h2>The product wall</h2>
+        <p>The lines LaPosh keeps in stock &mdash; including products chosen with Florida humidity in mind, and men&rsquo;s hair and beard care.</p>
+      </div>
+      <ul class="brands reveal">
+        <li>Keune CARE</li>
+        <li>Keune 1922 for Men</li>
+        <li>Kitoko Oil Treatment</li>
+        <li>Kitoko ARTE Styling</li>
+        <li>Aluram</li>
+        <li>Aquage</li>
+        <li>IGK</li>
+        <li>ReVive ProCare</li>
+        <li>Hempz / CBD</li>
+        <li>Water Colors Root Concealer</li>
+        <li>Wet Brush</li>
+        <li>Olivia Garden</li>
+        <li>Ashton Anderson Makeup</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="sec" id="visit">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Find us</div>
+        <h2>In Northwood Plaza, off McMullen Booth</h2>
+      </div>
+      <div class="visit">
+        <div class="info reveal">
+          <div class="info-row">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div>
+              <div class="info-k">Address</div>
+              <div class="info-v"><a href="https://maps.google.com/?cid=6824428551439321129" target="_blank" rel="noopener">2566 N McMullen Booth Rd, Suite D<br>Clearwater, FL 33761</a></div>
+            </div>
+          </div>
+          <div class="info-row">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <div>
+              <div class="info-k">Phone</div>
+              <div class="info-v"><a href="tel:+17277261600">(727) 726-1600</a></div>
+            </div>
+          </div>
+          <div class="info-row">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <div style="width:100%">
+              <div class="info-k">Hours</div>
+              <ul class="hrs">
+                <li class="closed"><span class="d">Monday</span><span class="t">Closed</span></li>
+                <li><span class="d">Tuesday</span><span class="t">9:00 AM &ndash; 7:00 PM</span></li>
+                <li><span class="d">Wednesday</span><span class="t">9:00 AM &ndash; 7:00 PM</span></li>
+                <li><span class="d">Thursday</span><span class="t">9:00 AM &ndash; 7:00 PM</span></li>
+                <li><span class="d">Friday</span><span class="t">9:00 AM &ndash; 5:00 PM</span></li>
+                <li><span class="d">Saturday</span><span class="t">9:00 AM &ndash; 4:00 PM</span></li>
+                <li class="closed"><span class="d">Sunday</span><span class="t">Closed</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <figure class="split-fig reveal">
+          <img src="images/storefront.jpg" width="480" height="640" alt="The LaPosh Salon storefront in Northwood Plaza, with black lettering on the cream building facade." loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="sec sec-green">
+    <div class="wrap">
+      <div class="fin reveal">
+        <h2>Come see us in Countryside</h2>
+        <p>Appointments are recommended &mdash; give the salon a call and we&rsquo;ll find you a time. Consultations are free if you&rsquo;d like to talk first.</p>
+        <div class="hero-cta">
+          <a class="btn btn-1" href="tel:+17277261600">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call (727) 726-1600
+          </a>
+          <a class="btn btn-2" href="https://maps.google.com/?cid=6824428551439321129" target="_blank" rel="noopener">
+            Get directions
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-in">
+      <div>
+        <div class="ft-name">LaPosh Salon</div>
+        <p>A full service hair, nail and makeup salon in Northwood Plaza, in the heart of Countryside &mdash; here since 1990.</p>
+        <p>2566 N McMullen Booth Rd, Suite D, Clearwater, FL 33761<br><a href="tel:+17277261600" style="color:var(--green);font-weight:700">(727) 726-1600</a></p>
+      </div>
+      <div>
+        <div class="info-k" style="margin-bottom:9px">Hours</div>
+        <p style="margin-top:0">Tue &ndash; Thu&nbsp;&nbsp;9:00 AM &ndash; 7:00 PM<br>Friday&nbsp;&nbsp;9:00 AM &ndash; 5:00 PM<br>Saturday&nbsp;&nbsp;9:00 AM &ndash; 4:00 PM<br>Sunday &amp; Monday&nbsp;&nbsp;Closed</p>
+      </div>
+    </div>
+    <div class="ft-b">
+      <span>&copy; <span id="yr">2026</span> LaPosh Salon. All rights reserved.</span>
+      <span>Website by <a href="https://wilsoninnovations.net" target="_blank" rel="noopener">Wilson Innovations</a></span>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"HairSalon",
+  "name":"LaPosh Salon",
+  "url":"https://wilsoninnovations.net/laposh-salon/",
+  "image":"https://wilsoninnovations.net/laposh-salon/images/salon-interior.jpg",
+  "telephone":"+1-727-726-1600",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"2566 N McMullen Booth Rd, Suite D",
+    "addressLocality":"Clearwater",
+    "addressRegion":"FL",
+    "postalCode":"33761",
+    "addressCountry":"US"
+  },
+  "aggregateRating":{
+    "@type":"AggregateRating",
+    "ratingValue":"4.8",
+    "reviewCount":"106"
+  },
+  "openingHoursSpecification":[
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday"],"opens":"09:00","closes":"19:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"09:00","closes":"17:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"16:00"}
+  ],
+  "areaServed":["Clearwater","Safety Harbor","Dunedin","Palm Harbor","Oldsmar","Tarpon Springs"]
+}
+</script>
+
+<script>
+(function(){
+  document.documentElement.className += " js";
+  var y=document.getElementById("yr"); if(y) y.textContent=new Date().getFullYear();
+
+  var els=[].slice.call(document.querySelectorAll(".reveal"));
+  if(!("IntersectionObserver" in window)){
+    els.forEach(function(e){e.classList.add("in")});
+    return;
+  }
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        var p=en.target.parentNode, sibs=p?[].slice.call(p.children).filter(function(c){return c.classList&&c.classList.contains("reveal")}):[];
+        var i=sibs.indexOf(en.target);
+        en.target.style.transitionDelay=(i>0?Math.min(i,3)*0.1:0)+"s";
+        en.target.classList.add("in");
+        io.unobserve(en.target);
+      }
+    });
+  },{threshold:0,rootMargin:"0px 0px 12% 0px"});
+  els.forEach(function(e){io.observe(e)});
+
+  // momentum-scroll safety sweep
+  function sweep(){
+    els.forEach(function(e){
+      if(!e.classList.contains("in") && e.getBoundingClientRect().top < window.innerHeight){
+        e.classList.add("in"); io.unobserve(e);
+      }
+    });
+  }
+  window.addEventListener("load",sweep);
+  setTimeout(sweep,1400);
+})();
+</script>
+
+</body>
+</html>
